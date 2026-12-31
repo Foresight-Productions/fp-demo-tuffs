@@ -1,0 +1,2 @@
+(()=>{const n=document.getElementById('nav'),t=n.querySelector('.nav-toggle'),set=o=>{n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+t.onclick=()=>set(!n.classList.contains('open'));n.querySelector('.nav-links').onclick=e=>{if(e.target.closest('a'))set(false)};addEventListener('keydown',e=>{if(e.key=='Escape'&&n.classList.contains('open')){set(false);t.focus()}});matchMedia('(min-width:769px)').onchange=()=>set(false)})();
